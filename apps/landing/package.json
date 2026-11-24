@@ -59,7 +59,7 @@
     "@types/react-dom": "^19.2.3",
     "eslint": "^9.39.2",
     "eslint-config-next": "^16.1.6",
-    "sanity": "^5.1.0",
+    "sanity": "^5.31.2",
     "shadcn": "^3.6.2",
     "tailwindcss": "^4.2.1",
     "tsx": "^4.21.0",
